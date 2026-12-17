@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Patient List</title>
+</head>
+<body>
+    <h1>Patient List</h1>
+    <form method="get" action="/patients-page">
+        <input type="text" name="q" placeholder="Search by name or phone" value="{{ request.query_params.get('q', '') }}">
+        <input type="hidden" name="per_page" value="{{ per_page }}">
+        <button type="submit">Search</button>
+    </form>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Phone</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for patient in patients %}
+            <tr>
+                <td>{{ patient.id }}</td>
+                <td>{{ patient.name }}</td>
+                <td>{{ patient.age }}</td>
+                <td>{{ patient.gender }}</td>
+                <td>{{ patient.phone }}</td>
+                <td>{{ patient.email }}</td>
+            </tr>
+            {% else %}
+            <tr>
+                <td colspan="6">No patients found.</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <div>
+       {% if page > 1 %}
+            <a href="/patients-page?page={{ page - 1 }}&per_page={{ per_page }}&q={{ request.query_params.get('q', '') }}">
+                Previous
+            </a>
+        {% endif %}
+
+        <span>Page {{ page }} of {{ last_page }}</span>
+
+        {% if page < last_page %}
+            <a href="/patients-page?page={{ page + 1 }}&per_page={{ per_page }}&q={{ request.query_params.get('q', '') }}">
+                Next
+            </a>
+        {% endif %}
+    </div>
+</body>
+</html>

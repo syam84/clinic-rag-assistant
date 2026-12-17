@@ -1,0 +1,12 @@
+from rag.vector_store import get_collection,get_documents
+
+"""documents = get_documents("greencare_overlap","doc001")
+
+print(documents["ids"])"""
+
+result = get_documents("greencare_overlap", "doc001")
+
+for metadata, chunk in zip(result["metadatas"], result["documents"]):
+    print(f"\nChunk: {metadata['chunk_index']}")
+    print(chunk)
+    print("-" * 80)

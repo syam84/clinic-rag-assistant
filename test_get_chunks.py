@@ -1,0 +1,1 @@
+from rag.ingestion import ingest_document

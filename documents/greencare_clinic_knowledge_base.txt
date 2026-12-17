@@ -1,0 +1,82 @@
+GREENCARE CLINIC
+Synthetic Clinic Knowledge Base for RAG Retrieval Experiments
+
+IMPORTANT DATA NOTICE
+GreenCare Clinic is entirely fictional. Every policy, time, fee, contact detail, service, and procedure in this document is invented for software testing. Do not use this document as real medical or operational guidance.
+
+1. CLINIC OVERVIEW
+GreenCare Clinic is a fictional community clinic providing general consultations, basic laboratory services, and an on-site pharmacy. The clinic is open to registered patients and walk-in visitors, subject to appointment availability. The reception desk handles registration, appointment enquiries, billing questions, and directions to clinic services. The laboratory and pharmacy operate from separate counters inside the building. Patients should follow the signs at reception when arriving.
+
+2. OPENING HOURS
+The clinic's general opening hours are Monday to Friday, 8:30 AM to 6:00 PM, and Saturday, 9:00 AM to 1:00 PM. The clinic is closed on Sundays and on its published public holidays. Reception begins processing routine registrations at 8:30 AM on weekdays and 9:00 AM on Saturdays. The final routine consultation slot is scheduled 30 minutes before closing. Opening hours may differ for special events, and any temporary change is displayed at reception and on the clinic notice board.
+
+3. APPOINTMENT BOOKING
+Patients can request an appointment by calling the fictional reception number 000-555-0142 or by visiting the reception desk during opening hours. When booking, provide the patient's name, a contact number, the preferred date, and the preferred consultation type. Reception staff will confirm whether the requested slot is available. An appointment is not confirmed until reception provides a confirmation reference. Patients should keep that reference and mention it when checking in.
+
+4. WALK-IN VISITS
+Walk-in patients may register at reception without a prior appointment. They are seen according to clinician availability and the clinic's queue order. Patients with appointments are generally prioritised for their reserved slots, but delays can occur if an earlier consultation takes longer than expected. Reception can provide an estimated waiting time when the patient checks in. The estimate is not a guarantee because waiting times depend on the day's patient volume and clinical requirements.
+
+5. CHANGING AN APPOINTMENT
+A patient who needs to change an appointment should contact reception by phone or in person. Please provide the existing appointment date, the confirmation reference if available, and the preferred replacement date. Reception will check the schedule and offer available alternatives. A new appointment time is confirmed only after reception issues an updated confirmation reference. Patients should not assume that a requested change has been accepted until they receive confirmation.
+
+6. CANCELLING AN APPOINTMENT
+Patients should notify reception at least 4 hours before the scheduled appointment if they need to cancel. Cancellation can be requested by phone at 000-555-0142 or in person at the reception desk. The patient should provide their name and appointment details. Reception will record the cancellation and provide a cancellation reference. If a patient cannot give 4 hours' notice, they should still contact the clinic as soon as possible. The clinic does not charge a cancellation fee in this fictional policy.
+
+7. CHECK-IN AND ARRIVAL
+Patients with appointments should arrive 15 minutes before their scheduled time to complete check-in. New patients may need additional time to provide registration details. At reception, provide the appointment confirmation reference, if one was issued, and confirm the patient's name and contact number. Patients attending for a laboratory test should follow any test-specific preparation instructions provided by the clinician or laboratory. Arriving early does not guarantee that the consultation will begin immediately.
+
+8. NEW PATIENT REGISTRATION
+New patients should bring a valid photo identification document and provide their full name, date of birth, contact number, and current address. Reception creates a clinic registration record and assigns a fictional patient reference number. Patients should check that their contact details are correct before leaving the desk. If any detail changes later, the patient should ask reception to update the registration record. A patient reference number should be quoted during future administrative enquiries.
+
+9. BLOOD TEST FASTING
+Some blood tests require fasting for a period specified by the ordering clinician or laboratory. When fasting is required, the usual instruction at this fictional clinic is 8 to 12 hours, but the required duration can vary by test. Patients should follow the specific instruction they were given rather than assume that every blood test requires fasting. Water is generally permitted during fasting unless the clinician or laboratory has given different instructions. The clinic does not specify a universal water quantity in this document.
+
+10. MEDICATION AND FASTING QUESTIONS
+Patients who take regular medication and are scheduled for a fasting blood test should ask the ordering clinician for advice before changing, delaying, or skipping a dose. GreenCare Clinic's general preparation information does not determine whether a particular medicine should be taken while fasting. Reception staff cannot provide medication instructions. If a patient is unsure what to do, they should contact the clinician or laboratory before the test and explain which test and medication are involved.
+
+11. IF A PATIENT FEELS UNWELL BEFORE A TEST
+A patient who feels unwell before a scheduled blood test, or who is concerned about fasting, should contact the clinic before travelling for the test. During opening hours, the patient can call reception at 000-555-0142 and ask for the laboratory team to return the call. Reception will pass on the message; it does not provide a clinical assessment. If the situation appears urgent or the patient needs immediate help, they should use the appropriate local emergency service rather than wait for a routine clinic callback.
+
+12. LABORATORY ARRIVAL
+Patients attending for a blood test should check in at reception 15 minutes before the scheduled collection time. After check-in, reception directs the patient to the laboratory waiting area. Patients should bring any laboratory request form they were given and should tell the laboratory staff if they were instructed to fast. If a patient arrives late, the laboratory team will decide whether the collection can still be completed or whether a new slot is required. Reception can help arrange another appointment if necessary.
+
+13. LAB REPORT COLLECTION
+The expected report collection time is provided by the laboratory when the sample is collected because processing times vary by test. Patients can collect a printed report from the laboratory counter during clinic opening hours. The patient should bring their clinic reference number and photo identification. A family member collecting a report on someone else's behalf must first confirm the clinic's identity-verification requirements with reception. Reports are not handed out solely on the basis of a name given at the counter.
+
+14. REPORT STATUS ENQUIRIES
+For an enquiry about whether a laboratory report is ready, patients should call 000-555-0142 and ask reception to direct the enquiry to the laboratory team. The caller should provide the clinic reference number and the date the sample was collected. Reception may take a message if laboratory staff are busy. Staff will not disclose report contents over an unverified call. Questions about the meaning of a result should be directed to the ordering clinician.
+
+15. PHARMACY HOURS
+The on-site pharmacy is open Monday to Friday, 9:00 AM to 5:30 PM, and Saturday, 9:00 AM to 12:30 PM. It is closed on Sundays and public holidays. The pharmacy may close briefly for stock checks or scheduled breaks; a notice will be placed at the pharmacy counter when this happens. Pharmacy hours are shorter than the clinic's general opening hours. A patient visiting near closing time should check with pharmacy staff that the prescription can be processed before the counter closes.
+
+16. PRESCRIPTION COLLECTION
+Patients collecting a prescription should present the prescription issued by their clinician and confirm the patient's name at the pharmacy counter. Pharmacy staff check the prescription and advise whether the listed items are available. If an item is unavailable, staff can explain the available next steps and may ask the patient to contact the prescribing clinician. Reception staff do not manage prescription stock and cannot confirm medicine availability. Prescription collection is subject to the pharmacy's opening hours.
+
+17. PHARMACY REFILLS
+Patients requesting a repeat supply should contact the pharmacy counter at least 2 working days before they expect to need the item. They should provide the prescription details and allow pharmacy staff to check whether a valid repeat authorisation exists. A repeat supply is not guaranteed merely because the patient received the item previously. If a new prescription or clinician review is required, pharmacy staff will explain how to contact the prescribing clinician. The pharmacy does not accept refill requests through the reception desk.
+
+18. BILLING AND PAYMENT
+The clinic accepts cash, debit cards, and major credit cards at the billing counter. Payment is normally collected after the consultation or service unless reception has explained a different arrangement in advance. Patients should ask for an itemised receipt if they need a breakdown of charges. The fictional clinic does not accept personal cheques. Any question about a charge should be raised with the billing counter before the patient leaves, so staff can review the transaction.
+
+19. INSURANCE AND CLAIM DOCUMENTS
+Patients who intend to submit a claim to an insurer should ask the insurer which documents are required. The clinic can provide an itemised receipt and, where applicable, a copy of the paid invoice. The clinic does not guarantee that an insurer will reimburse a particular service. Patients should confirm coverage, approval requirements, and claim deadlines directly with their insurer before receiving a service. Reception can explain which standard billing documents the clinic is able to issue.
+
+20. FOLLOW-UP APPOINTMENTS
+A clinician may recommend a follow-up appointment and indicate an appropriate review period. Patients should contact reception to book the recommended follow-up slot. When booking, mention that the appointment is a follow-up and provide the date of the previous consultation if known. The clinic does not automatically create a follow-up booking unless reception confirms it. If symptoms change or a concern becomes urgent before the planned follow-up, patients should seek appropriate clinical advice rather than wait for the scheduled review.
+
+21. ACCESSIBILITY AND ASSISTANCE
+Patients who need help entering the clinic or reaching a service counter should tell reception when booking or on arrival. Reception can arrange for a staff member to assist within the clinic premises. Patients using mobility aids may ask reception for directions to the accessible entrance. If a patient needs a specific accommodation, they should describe the requirement in advance so the clinic can confirm whether it can be provided on the requested date.
+
+22. LOST PROPERTY
+Items found in the clinic are handed to reception and recorded in the lost-property log. A person enquiring about a missing item should describe it, state the approximate date and location where it was last seen, and provide a contact number. Reception will check the log and contact the person if a matching item is found. The clinic may ask the claimant to describe identifying features before returning an item. Unclaimed property is handled according to the clinic's internal procedure.
+
+23. FEEDBACK AND COMPLAINTS
+Patients can provide feedback or make a complaint in person at reception or by calling 000-555-0142 and asking for the clinic manager. The patient should describe the issue, the date it occurred, and the service area involved. Reception can record the concern and forward it to the manager. The clinic aims to acknowledge a complaint within 2 working days. A response requiring investigation may take longer, and the manager will explain the next steps.
+
+24. CONTACT DETAILS
+The fictional GreenCare Clinic reception number is 000-555-0142. The clinic's fictional email address is hello@greencare.example. Patients can use these details for appointment changes, opening-hour enquiries, report-status enquiries, and general administrative questions. For a laboratory question, ask reception to direct the message to the laboratory team. For a pharmacy stock or refill question, contact the pharmacy counter during pharmacy hours. The email address is for routine enquiries and is not monitored as an emergency service.
+
+25. EMERGENCY AND URGENT SITUATIONS
+The clinic is not an emergency department and does not provide a 24-hour emergency service. Patients who believe they are experiencing a medical emergency should contact their local emergency service or attend an appropriate emergency facility immediately. They should not wait for an email reply or a routine clinic callback. During opening hours, reception can help with general directions and administrative enquiries, but reception staff do not provide emergency medical assessment.
+
+END OF SYNTHETIC KNOWLEDGE BASE

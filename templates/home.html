@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clinic Management</title>
+</head>
+<body>
+    <h1>Welcome to {{clinic_info.name}}</h1>
+    <p>Location: {{clinic_info.location}}</p>
+    <p>Total Doctors: {{clinic_info.total_doctors}}</p>
+    {% if clinic_info.is_open %}
+        <p>Clinic Status: Open</p>
+    {% else %}
+        <p>Clinic Status: Closed</p>
+    {% endif %}
+    <h2>Our Doctors</h2>
+    <ul>
+        {% for doctor in doctors %}
+        <li>{{ doctor.name }} - {{ doctor.speciality }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
