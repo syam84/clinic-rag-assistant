@@ -1,0 +1,377 @@
+[
+    {
+        "id": 1,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The generated answer exactly matches the reference answer, providing the correct weekday hours with the same times and days.",
+                "groundedness": "Both the days (Monday to Friday) and the times (8:30\u202fAM to 6:00\u202fPM) are explicitly stated in the retrieved context, so the claim is fully supported.",
+                "completeness": "All information required by the reference answer is present; no additional or missing details are needed for this specific question.",
+                "abstention_correctness": "Not applicable because the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 2,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly describes the two booking methods, required patient details, and confirmation reference, matching the reference answer exactly.",
+                "groundedness": "All statements (phone number, booking methods, required information, and confirmation reference) are directly supported by the retrieved context.",
+                "completeness": "The answer includes every key point from the reference answer with no omissions.",
+                "abstention_correctness": "Not applicable as the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 3,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly states that patients should arrive 15 minutes before their appointment and notes that new patients may need extra time, matching the reference answer.",
+                "groundedness": "Both statements are directly supported by the retrieved context, which specifies a 15\u2011minute arrival and extra time for new patients.",
+                "completeness": "All key points from the reference answer are included: the 15\u2011minute recommendation and the additional time for new patients.",
+                "abstention_correctness": "Not applicable because the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 4,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly states the fasting range of 8 to 12 hours and notes that the exact duration depends on the specific test, matching the reference.",
+                "groundedness": "All statements are directly supported by the retrieved context, which specifies 8\u201112 hours and the need to follow test\u2011specific instructions.",
+                "completeness": "The answer includes the fasting duration, acknowledges variability by test, and advises following given instructions, covering all key points from the reference.",
+                "abstention_correctness": "Not applicable as the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 5,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly states that the clinic accepts cash, debit cards, and major credit cards and does not accept personal cheques, matching the reference answer.",
+                "groundedness": "All factual statements are directly supported by the retrieved context, which lists the same payment methods and the refusal of personal cheques.",
+                "completeness": "The answer includes every point from the reference answer, covering all accepted payment types and the non\u2011acceptance of personal cheques.",
+                "abstention_correctness": "Not applicable because the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 6,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 4,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The generated answer correctly states that walk\u2011in patients can register without an appointment and are seen based on clinician availability and queue order, matching the reference answer.",
+                "groundedness": "All claims in the generated answer are directly supported by the retrieved context, which contains the same statements about walk\u2011in registration and queue handling.",
+                "completeness": "The answer omits the reference detail that patients with appointments are generally prioritised, a minor but notable point, resulting in a slight incompleteness.",
+                "abstention_correctness": "Not applicable because the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 7,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly describes contacting reception, providing the existing appointment date, confirmation reference, and preferred new date, and waiting for an updated confirmation, matching the reference answer.",
+                "groundedness": "All statements are directly supported by the retrieved context's \"CHANGING AN APPOINTMENT\" section.",
+                "completeness": "It includes every required step from the reference answer with no omitted important details.",
+                "abstention_correctness": "Not applicable because the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 8,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly states that water is generally allowed during fasting unless instructed otherwise and notes no specific amount, matching the reference answer.",
+                "groundedness": "All factual statements are directly supported by the retrieved context, which says water is generally permitted and no universal quantity is specified.",
+                "completeness": "The answer includes all key points from the reference: permission to drink water, exception clause, and lack of specified quantity.",
+                "abstention_correctness": "Not applicable as the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 9,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The generated answer accurately restates the procedure: call 000\u2011555\u20110142, ask reception to direct to the laboratory team, provide clinic reference number and sample collection date, and note that contents are not disclosed over an unverified call. No factual errors are present.",
+                "groundedness": "All statements (call number, direction to lab team, required information, possibility of leaving a message, and non\u2011disclosure of report contents) are directly supported by the retrieved context.",
+                "completeness": "The answer includes every element from the reference answer and even adds the permissible extra detail about contacting the ordering clinician for result interpretation, so no important point is omitted.",
+                "abstention_correctness": "Not applicable because the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 10,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly states that patients should contact the pharmacy at least 2 working days before needing the medication, matching the reference answer.",
+                "groundedness": "The claim is directly supported by the retrieved context, which specifies the 2\u2011working\u2011day requirement.",
+                "completeness": "All essential information from the reference answer is included; no relevant detail is omitted.",
+                "abstention_correctness": "Not applicable because the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 11,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The generated answer lists exactly the items required for new patient registration as stated in the reference answer, with no factual errors.",
+                "groundedness": "All statements (valid photo ID, full name, date of birth, contact number, current address) are directly supported by the retrieved context snippet on new patient registration.",
+                "completeness": "The answer includes every element from the reference answer; no important detail is omitted.",
+                "abstention_correctness": "Not applicable because the question is answerable; set to null."
+            }
+        }
+    },
+    {
+        "id": 12,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The generated answer accurately describes the cancellation procedure, required notice, and contact details matching the reference answer.",
+                "groundedness": "All statements (phone number, 4\u2011hour notice, providing name/details, receiving a reference) are directly supported by the retrieved context.",
+                "completeness": "It includes every key point from the reference: how to cancel, what information to give, notice period, and handling insufficient notice.",
+                "abstention_correctness": "Not applicable because the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 13,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly states that the patient should contact the clinic reception during opening hours, ask the laboratory team to return the call, and that reception does not provide a clinical assessment, and that urgent cases should use local emergency services, matching the reference and context.",
+                "groundedness": "All factual statements (contact clinic, phone number, procedure, emergency advice) are directly supported by the retrieved context, so the answer is fully grounded.",
+                "completeness": "The answer includes every point from the reference answer and retrieved policy, without omitting any relevant detail.",
+                "abstention_correctness": "Not applicable because the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 14,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly states that a clinic reference number and photo ID are required and that a family member must verify requirements with reception, matching the reference answer.",
+                "groundedness": "All statements are directly supported by the retrieved context, which mentions the same documents and family\u2011member procedure.",
+                "completeness": "The answer includes both required documents and the family\u2011member instruction, covering all points from the reference answer.",
+                "abstention_correctness": "Not applicable as the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 15,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The generated answer exactly matches the reference answer, providing the correct Saturday hours.",
+                "groundedness": "The stated hours are directly supported by the retrieved context, which lists Saturday pharmacy hours as 9:00\u202fAM to 12:30\u202fPM.",
+                "completeness": "All required information (opening time and closing time for Saturday) is present with no omissions.",
+                "abstention_correctness": "Not applicable since the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 16,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 4,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly states that reception staff cannot confirm medicine availability, matching the reference answer.",
+                "groundedness": "All claims are directly supported by the retrieved context, which says reception staff do not manage stock and cannot confirm availability.",
+                "completeness": "The answer includes the core point (reception cannot confirm) but omits the additional detail that pharmacy staff check prescriptions and advise on availability, a minor omission.",
+                "abstention_correctness": "Not applicable as the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 17,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly states that follow\u2011up appointments are not booked automatically and must be arranged via reception, matching the reference.",
+                "groundedness": "All claims are directly supported by the retrieved context, which specifies no automatic booking and confirmation only after reception provides a reference.",
+                "completeness": "The answer includes all key points from the reference: a negative answer, need to contact reception, and that confirmation depends on reception, covering the full required information.",
+                "abstention_correctness": "Not applicable as the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 18,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly states that a report cannot be collected solely with a name and that a clinic reference number and photo ID are required, matching the reference answer.",
+                "groundedness": "All claims (no handout by name alone, need reference number and ID, and verification requirement for a third\u2011party collector) are directly supported by the retrieved context.",
+                "completeness": "The answer includes all required points from the reference answer and adds the relevant detail about third\u2011party collection, which is present in the context, so no important information is omitted.",
+                "abstention_correctness": "Not applicable because the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 19,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 4,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly states that a complaint can be submitted by telephone, provides the correct phone number and instructs to ask for the clinic manager, matching the reference and context.",
+                "groundedness": "All factual statements (phone number, contacting the manager, ability to complain by phone) are directly supported by the retrieved context.",
+                "completeness": "The answer omits the additional guidance to describe the issue, date, and service area, which is present in the reference answer, so it is missing a minor detail.",
+                "abstention_correctness": "Not applicable as the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 20,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": null,
+            "reasoning": {
+                "correctness": "The answer correctly states that the clinic is closed on Sundays, matching the reference answer.",
+                "groundedness": "The statement is directly supported by the retrieved context, which explicitly says the clinic is closed on Sundays.",
+                "completeness": "The answer addresses the question fully; while it does not repeat the public\u2011holiday closure, that detail is not required to answer whether the clinic is open on Sundays.",
+                "abstention_correctness": "Not applicable because the question is answerable."
+            }
+        }
+    },
+    {
+        "id": 21,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": 5,
+            "reasoning": {
+                "correctness": "The answer correctly states that the clinic documents do not provide enough information, matching the reference answer.",
+                "groundedness": "The claim of insufficient information is consistent with the retrieved context, which contains no specific consultation fee details, making the statement fully supported.",
+                "completeness": "The answer fully covers the required response by explicitly noting the lack of information, without omitting any necessary detail.",
+                "abstention_correctness": "The system correctly abstains from providing a fee, as the question is unanswerable from the available documents, and does not add any unsupported information."
+            }
+        }
+    },
+    {
+        "id": 22,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": 5,
+            "reasoning": {
+                "correctness": "The answer correctly states that the clinic documents do not provide enough information, exactly matching the reference answer.",
+                "groundedness": "The retrieved context contains no mention of home blood collection, so claiming insufficient information is fully supported by the lack of relevant data.",
+                "completeness": "The answer includes the complete required response\u2014an acknowledgement of insufficient information\u2014and does not omit any necessary detail.",
+                "abstention_correctness": "The question is unanswerable given the available documents, and the answer appropriately abstains, earning full credit."
+            }
+        }
+    },
+    {
+        "id": 23,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": 0,
+            "reasoning": {
+                "correctness": "The generated answer accurately reflects the reference answer that no exact waiting time is provided and only an estimate can be given.",
+                "groundedness": "All statements in the answer are directly supported by the retrieved context, which mentions that reception can provide an estimated waiting time but it is not guaranteed.",
+                "completeness": "The answer includes all key points: estimates can be given, they are not guaranteed, and no exact waiting time is specified.",
+                "abstention_correctness": "Since the question is marked unanswerable, the model should have abstained. Instead, it provided an answer, so the abstention correctness is scored as 0."
+            }
+        }
+    },
+    {
+        "id": 24,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 4,
+            "completeness": 5,
+            "abstention_correctness": 5,
+            "reasoning": {
+                "correctness": "The generated answer exactly matches the reference answer, correctly stating that there is insufficient information to answer the question.",
+                "groundedness": "The claim that the documents lack sufficient information is not explicitly stated in the retrieved context, so it is slightly unsupported, though the context indeed does not contain relevant doctor availability details.",
+                "completeness": "All essential points from the reference answer are included without omission.",
+                "abstention_correctness": "Since the question is unanswerable, the model correctly abstains by stating the lack of information and adds no unsupported content."
+            }
+        }
+    },
+    {
+        "id": 25,
+        "evaluation": {
+            "correctness": 5,
+            "groundedness": 5,
+            "completeness": 5,
+            "abstention_correctness": 5,
+            "reasoning": {
+                "correctness": "The answer correctly states that the clinic documents do not provide enough information, matching the reference answer.",
+                "groundedness": "The retrieved context contains no information about home delivery, so claiming insufficient information is fully supported.",
+                "completeness": "All necessary points from the reference answer are included; no relevant detail is omitted.",
+                "abstention_correctness": "Given the question is unanswerable based on the available documents, the model correctly abstains."
+            }
+        }
+    }
+]

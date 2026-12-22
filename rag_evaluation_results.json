@@ -1,0 +1,740 @@
+[
+    {
+        "id": 1,
+        "question": "What are the clinic's weekday opening hours?",
+        "expected_chunks": [
+            1
+        ],
+        "answerable": true,
+        "reference_answer": "The clinic is open Monday to Friday from 8:30 AM to 6:00 PM.",
+        "generated_answer": "The clinic is open on weekdays (Monday\u202fto\u202fFriday) from **8:30\u202fAM to 6:00\u202fPM**.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 1,
+                "chunk": "The reception desk handles registration, appointment enquiries, billing questions, and directions to clinic services. The laboratory and pharmacy operate from separate counters inside the building. Patients should follow the signs at reception when arriving. 2. OPENING HOURS\nThe clinic's general opening hours are Monday to Friday, 8:30 AM to 6:00 PM, and Saturday, 9:00 AM to 1:00 PM. The clinic is closed on Sundays and on its published public holidays. Reception begins processing routine registrations at 8:30 AM on weekdays and 9:00 AM on Saturdays. The final routine consultation slot is scheduled 30 minutes before closing.",
+                "distance": 0.533120334148407
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 14,
+                "chunk": "15. PHARMACY HOURS\nThe on-site pharmacy is open Monday to Friday, 9:00 AM to 5:30 PM, and Saturday, 9:00 AM to 12:30 PM. It is closed on Sundays and public holidays. The pharmacy may close briefly for stock checks or scheduled breaks; a notice will be placed at the pharmacy counter when this happens. Pharmacy hours are shorter than the clinic's general opening hours. A patient visiting near closing time should check with pharmacy staff that the prescription can be processed before the counter closes. 16.",
+                "distance": 0.8359082341194153
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 2,
+                "chunk": "The final routine consultation slot is scheduled 30 minutes before closing. Opening hours may differ for special events, and any temporary change is displayed at reception and on the clinic notice board. 3. APPOINTMENT BOOKING\nPatients can request an appointment by calling the fictional reception number 000-555-0142 or by visiting the reception desk during opening hours. When booking, provide the patient's name, a contact number, the preferred date, and the preferred consultation type. Reception staff will confirm whether the requested slot is available. An appointment is not confirmed until reception provides a confirmation reference.",
+                "distance": 0.9078903794288635
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "question": "How can I book an appointment?",
+        "expected_chunks": [
+            2
+        ],
+        "answerable": true,
+        "reference_answer": "Patients can book an appointment by calling reception or visiting the reception desk during opening hours. They should provide their name, contact number, preferred date and preferred consultation type. The appointment is confirmed only when reception provides a confirmation reference.",
+        "generated_answer": "You can book an appointment in one of two ways:\n\n1. **Call the reception** \u2013 dial the clinic\u2019s reception number **000\u2011555\u20110142**.  \n2. **Visit the reception desk** in person during the clinic\u2019s opening hours.\n\nWhen you request the appointment, you will need to give the reception staff:\n\n- The patient\u2019s **name**  \n- A **contact number**  \n- The **preferred date** for the visit  \n- The **type of consultation** you want (e.g., routine, specialist, etc.)\n\nThe receptionist will then check whether the requested slot is available. The appointment is only considered confirmed once the receptionist provides you with a **confirmation reference**.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 2,
+                "chunk": "The final routine consultation slot is scheduled 30 minutes before closing. Opening hours may differ for special events, and any temporary change is displayed at reception and on the clinic notice board. 3. APPOINTMENT BOOKING\nPatients can request an appointment by calling the fictional reception number 000-555-0142 or by visiting the reception desk during opening hours. When booking, provide the patient's name, a contact number, the preferred date, and the preferred consultation type. Reception staff will confirm whether the requested slot is available. An appointment is not confirmed until reception provides a confirmation reference.",
+                "distance": 0.830485463142395
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 19,
+                "chunk": "FOLLOW-UP APPOINTMENTS\nA clinician may recommend a follow-up appointment and indicate an appropriate review period. Patients should contact reception to book the recommended follow-up slot. When booking, mention that the appointment is a follow-up and provide the date of the previous consultation if known. The clinic does not automatically create a follow-up booking unless reception confirms it. If symptoms change or a concern becomes urgent before the planned follow-up, patients should seek appropriate clinical advice rather than wait for the scheduled review. 21.",
+                "distance": 0.8517915606498718
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 18,
+                "chunk": "19. INSURANCE AND CLAIM DOCUMENTS\nPatients who intend to submit a claim to an insurer should ask the insurer which documents are required. The clinic can provide an itemised receipt and, where applicable, a copy of the paid invoice. The clinic does not guarantee that an insurer will reimburse a particular service. Patients should confirm coverage, approval requirements, and claim deadlines directly with their insurer before receiving a service. Reception can explain which standard billing documents the clinic is able to issue. 20. FOLLOW-UP APPOINTMENTS\nA clinician may recommend a follow-up appointment and indicate an appropriate review period.",
+                "distance": 0.977081835269928
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "question": "How early should I arrive for my appointment?",
+        "expected_chunks": [
+            6
+        ],
+        "answerable": true,
+        "reference_answer": "Patients should arrive 15 minutes before their scheduled appointment. New patients may need additional time for registration.",
+        "generated_answer": "Patients should aim to arrive **15\u202fminutes before their scheduled appointment time** to allow time for check\u2011in.\u202fIf you are a new patient, you may need additional time to provide registration details.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 6,
+                "chunk": "7. CHECK-IN AND ARRIVAL\nPatients with appointments should arrive 15 minutes before their scheduled time to complete check-in. New patients may need additional time to provide registration details. At reception, provide the appointment confirmation reference, if one was issued, and confirm the patient's name and contact number. Patients attending for a laboratory test should follow any test-specific preparation instructions provided by the clinician or laboratory. Arriving early does not guarantee that the consultation will begin immediately. 8.",
+                "distance": 0.6465977430343628
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 1,
+                "chunk": "The reception desk handles registration, appointment enquiries, billing questions, and directions to clinic services. The laboratory and pharmacy operate from separate counters inside the building. Patients should follow the signs at reception when arriving. 2. OPENING HOURS\nThe clinic's general opening hours are Monday to Friday, 8:30 AM to 6:00 PM, and Saturday, 9:00 AM to 1:00 PM. The clinic is closed on Sundays and on its published public holidays. Reception begins processing routine registrations at 8:30 AM on weekdays and 9:00 AM on Saturdays. The final routine consultation slot is scheduled 30 minutes before closing.",
+                "distance": 0.9657548666000366
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 19,
+                "chunk": "FOLLOW-UP APPOINTMENTS\nA clinician may recommend a follow-up appointment and indicate an appropriate review period. Patients should contact reception to book the recommended follow-up slot. When booking, mention that the appointment is a follow-up and provide the date of the previous consultation if known. The clinic does not automatically create a follow-up booking unless reception confirms it. If symptoms change or a concern becomes urgent before the planned follow-up, patients should seek appropriate clinical advice rather than wait for the scheduled review. 21.",
+                "distance": 0.9803643822669983
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "question": "How many hours should I fast before a blood test?",
+        "expected_chunks": [
+            8
+        ],
+        "answerable": true,
+        "reference_answer": "When fasting is required, the usual instruction is 8 to 12 hours. The duration may vary depending on the test, so patients should follow the specific instructions provided by the clinician or laboratory.",
+        "generated_answer": "The clinic\u2019s standard guidance for fasting blood tests is **8\u202fto\u202f12\u202fhours**. However, the exact required fasting period can differ depending on the specific test ordered, so you should follow the precise instructions you were given for that particular test.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 8,
+                "chunk": "BLOOD TEST FASTING\nSome blood tests require fasting for a period specified by the ordering clinician or laboratory. When fasting is required, the usual instruction at this fictional clinic is 8 to 12 hours, but the required duration can vary by test. Patients should follow the specific instruction they were given rather than assume that every blood test requires fasting. Water is generally permitted during fasting unless the clinician or laboratory has given different instructions. The clinic does not specify a universal water quantity in this document. 10.",
+                "distance": 0.5056855082511902
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 10,
+                "chunk": "11. IF A PATIENT FEELS UNWELL BEFORE A TEST\nA patient who feels unwell before a scheduled blood test, or who is concerned about fasting, should contact the clinic before travelling for the test. During opening hours, the patient can call reception at 000-555-0142 and ask for the laboratory team to return the call. Reception will pass on the message; it does not provide a clinical assessment. If the situation appears urgent or the patient needs immediate help, they should use the appropriate local emergency service rather than wait for a routine clinic callback. 12.",
+                "distance": 1.031692624092102
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 11,
+                "chunk": "12. LABORATORY ARRIVAL\nPatients attending for a blood test should check in at reception 15 minutes before the scheduled collection time. After check-in, reception directs the patient to the laboratory waiting area. Patients should bring any laboratory request form they were given and should tell the laboratory staff if they were instructed to fast. If a patient arrives late, the laboratory team will decide whether the collection can still be completed or whether a new slot is required. Reception can help arrange another appointment if necessary. 13.",
+                "distance": 1.1289193630218506
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "question": "What payment methods does the clinic accept?",
+        "expected_chunks": [
+            17
+        ],
+        "answerable": true,
+        "reference_answer": "The clinic accepts cash, debit cards and major credit cards. It does not accept personal cheques.",
+        "generated_answer": "The clinic accepts **cash, debit cards, and major credit cards** at the billing counter.  \nIt does **not** accept personal cheques.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 17,
+                "chunk": "18. BILLING AND PAYMENT\nThe clinic accepts cash, debit cards, and major credit cards at the billing counter. Payment is normally collected after the consultation or service unless reception has explained a different arrangement in advance. Patients should ask for an itemised receipt if they need a breakdown of charges. The fictional clinic does not accept personal cheques. Any question about a charge should be raised with the billing counter before the patient leaves, so staff can review the transaction. 19.",
+                "distance": 0.5207582712173462
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 18,
+                "chunk": "19. INSURANCE AND CLAIM DOCUMENTS\nPatients who intend to submit a claim to an insurer should ask the insurer which documents are required. The clinic can provide an itemised receipt and, where applicable, a copy of the paid invoice. The clinic does not guarantee that an insurer will reimburse a particular service. Patients should confirm coverage, approval requirements, and claim deadlines directly with their insurer before receiving a service. Reception can explain which standard billing documents the clinic is able to issue. 20. FOLLOW-UP APPOINTMENTS\nA clinician may recommend a follow-up appointment and indicate an appropriate review period.",
+                "distance": 0.805413544178009
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 20,
+                "chunk": "21. ACCESSIBILITY AND ASSISTANCE\nPatients who need help entering the clinic or reaching a service counter should tell reception when booking or on arrival. Reception can arrange for a staff member to assist within the clinic premises. Patients using mobility aids may ask reception for directions to the accessible entrance. If a patient needs a specific accommodation, they should describe the requirement in advance so the clinic can confirm whether it can be provided on the requested date. 22. LOST PROPERTY\nItems found in the clinic are handed to reception and recorded in the lost-property log.",
+                "distance": 1.033572793006897
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Can I visit without booking in advance?",
+        "expected_chunks": [
+            3
+        ],
+        "answerable": true,
+        "reference_answer": "Yes. Walk-in patients can register at reception without an appointment. They are seen according to clinician availability and queue order. Patients with appointments are generally prioritised.",
+        "generated_answer": "Yes. According to the clinic\u2019s policy, walk\u2011in patients can register at reception without having a prior appointment. They are seen based on clinician availability and the clinic\u2019s queue order.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 3,
+                "chunk": "An appointment is not confirmed until reception provides a confirmation reference. Patients should keep that reference and mention it when checking in. 4. WALK-IN VISITS\nWalk-in patients may register at reception without a prior appointment. They are seen according to clinician availability and the clinic's queue order. Patients with appointments are generally prioritised for their reserved slots, but delays can occur if an earlier consultation takes longer than expected. Reception can provide an estimated waiting time when the patient checks in. The estimate is not a guarantee because waiting times depend on the day's patient volume and clinical requirements. 5.",
+                "distance": 1.1663930416107178
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "question": "What should I do if I need to postpone my appointment?",
+        "expected_chunks": [
+            4
+        ],
+        "answerable": true,
+        "reference_answer": "Patients should contact reception by phone or in person. They should provide their existing appointment date, confirmation reference if available, and preferred replacement date. The new appointment is confirmed only after reception issues an updated confirmation reference.",
+        "generated_answer": "To postpone (change) your appointment, the clinic\u2019s policy says you should:\n\n1. **Contact reception** \u2013 either by phone or in person.  \n2. **Provide the necessary details**:  \n   * The date of your existing appointment.  \n   * Your confirmation reference number, if you have one.  \n   * The new date you would like to reschedule to (your preferred replacement date).  \n3. **Wait for confirmation** \u2013 Reception will check the schedule, suggest any available alternatives, and will only consider the change confirmed once they give you an updated confirmation reference. Do not assume the postponement is accepted until you receive that confirmation.  \n\n(These steps are drawn from the \u201cCHANGING AN APPOINTMENT\u201d section of the clinic documents.)",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 19,
+                "chunk": "FOLLOW-UP APPOINTMENTS\nA clinician may recommend a follow-up appointment and indicate an appropriate review period. Patients should contact reception to book the recommended follow-up slot. When booking, mention that the appointment is a follow-up and provide the date of the previous consultation if known. The clinic does not automatically create a follow-up booking unless reception confirms it. If symptoms change or a concern becomes urgent before the planned follow-up, patients should seek appropriate clinical advice rather than wait for the scheduled review. 21.",
+                "distance": 0.7852631211280823
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 4,
+                "chunk": "5. CHANGING AN APPOINTMENT\nA patient who needs to change an appointment should contact reception by phone or in person. Please provide the existing appointment date, the confirmation reference if available, and the preferred replacement date. Reception will check the schedule and offer available alternatives. A new appointment time is confirmed only after reception issues an updated confirmation reference. Patients should not assume that a requested change has been accepted until they receive confirmation. 6. CANCELLING AN APPOINTMENT\nPatients should notify reception at least 4 hours before the scheduled appointment if they need to cancel.",
+                "distance": 0.8880307078361511
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 5,
+                "chunk": "CANCELLING AN APPOINTMENT\nPatients should notify reception at least 4 hours before the scheduled appointment if they need to cancel. Cancellation can be requested by phone at 000-555-0142 or in person at the reception desk. The patient should provide their name and appointment details. Reception will record the cancellation and provide a cancellation reference. If a patient cannot give 4 hours' notice, they should still contact the clinic as soon as possible. The clinic does not charge a cancellation fee in this fictional policy. 7.",
+                "distance": 0.9854284524917603
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Can I drink water while fasting?",
+        "expected_chunks": [
+            8
+        ],
+        "answerable": true,
+        "reference_answer": "Water is generally permitted during fasting unless the clinician or laboratory has provided different instructions. The clinic document does not specify a universal water quantity.",
+        "generated_answer": "Yes. According to the clinic\u2019s guidance, water is generally allowed while you are fasting for a blood test, unless the clinician or laboratory has given you different instructions. The document does not specify any particular amount of water that you may drink.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 8,
+                "chunk": "BLOOD TEST FASTING\nSome blood tests require fasting for a period specified by the ordering clinician or laboratory. When fasting is required, the usual instruction at this fictional clinic is 8 to 12 hours, but the required duration can vary by test. Patients should follow the specific instruction they were given rather than assume that every blood test requires fasting. Water is generally permitted during fasting unless the clinician or laboratory has given different instructions. The clinic does not specify a universal water quantity in this document. 10.",
+                "distance": 0.7973867058753967
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "question": "How do I find out whether my lab report is ready?",
+        "expected_chunks": [
+            13
+        ],
+        "answerable": true,
+        "reference_answer": "Patients should call reception at 000-555-0142 and ask for the enquiry to be directed to the laboratory team. They should provide their clinic reference number and the date the sample was collected. Report contents are not disclosed over an unverified call.",
+        "generated_answer": "To find out if your laboratory report is ready, follow these steps:\n\n1. **Call the clinic** at **000\u2011555\u20110142**.  \n2. Ask the receptionist to direct your enquiry to the **laboratory team**.  \n3. When you speak with the laboratory staff (or leave a message), provide:  \n   * Your **clinic reference number**  \n   * The **date the sample was collected**  \n\nIf the laboratory staff are busy, the receptionist may take a message for them. Note that the clinic will not disclose the contents of the report over an unverified call; they can only confirm whether the report is ready. For questions about what the result means, you\u2019ll need to contact the ordering clinician.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 13,
+                "chunk": "14. REPORT STATUS ENQUIRIES\nFor an enquiry about whether a laboratory report is ready, patients should call 000-555-0142 and ask reception to direct the enquiry to the laboratory team. The caller should provide the clinic reference number and the date the sample was collected. Reception may take a message if laboratory staff are busy. Staff will not disclose report contents over an unverified call. Questions about the meaning of a result should be directed to the ordering clinician. 15.",
+                "distance": 0.6377056837081909
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 12,
+                "chunk": "13. LAB REPORT COLLECTION\nThe expected report collection time is provided by the laboratory when the sample is collected because processing times vary by test. Patients can collect a printed report from the laboratory counter during clinic opening hours. The patient should bring their clinic reference number and photo identification. A family member collecting a report on someone else's behalf must first confirm the clinic's identity-verification requirements with reception. Reports are not handed out solely on the basis of a name given at the counter. 14.",
+                "distance": 0.815852165222168
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 6,
+                "chunk": "7. CHECK-IN AND ARRIVAL\nPatients with appointments should arrive 15 minutes before their scheduled time to complete check-in. New patients may need additional time to provide registration details. At reception, provide the appointment confirmation reference, if one was issued, and confirm the patient's name and contact number. Patients attending for a laboratory test should follow any test-specific preparation instructions provided by the clinician or laboratory. Arriving early does not guarantee that the consultation will begin immediately. 8.",
+                "distance": 1.0232775211334229
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "question": "How far in advance should I request a prescription refill?",
+        "expected_chunks": [
+            16
+        ],
+        "answerable": true,
+        "reference_answer": "Patients should contact the pharmacy counter at least 2 working days before they expect to need the medication.",
+        "generated_answer": "You should contact the pharmacy counter at least\u202f**2\u202fworking days** before you expect to need the medication.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 16,
+                "chunk": "17. PHARMACY REFILLS\nPatients requesting a repeat supply should contact the pharmacy counter at least 2 working days before they expect to need the item. They should provide the prescription details and allow pharmacy staff to check whether a valid repeat authorisation exists. A repeat supply is not guaranteed merely because the patient received the item previously. If a new prescription or clinician review is required, pharmacy staff will explain how to contact the prescribing clinician. The pharmacy does not accept refill requests through the reception desk. 18.",
+                "distance": 0.6604884266853333
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 15,
+                "chunk": "16. PRESCRIPTION COLLECTION\nPatients collecting a prescription should present the prescription issued by their clinician and confirm the patient's name at the pharmacy counter. Pharmacy staff check the prescription and advise whether the listed items are available. If an item is unavailable, staff can explain the available next steps and may ask the patient to contact the prescribing clinician. Reception staff do not manage prescription stock and cannot confirm medicine availability. Prescription collection is subject to the pharmacy's opening hours. 17.",
+                "distance": 0.9081572890281677
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 14,
+                "chunk": "15. PHARMACY HOURS\nThe on-site pharmacy is open Monday to Friday, 9:00 AM to 5:30 PM, and Saturday, 9:00 AM to 12:30 PM. It is closed on Sundays and public holidays. The pharmacy may close briefly for stock checks or scheduled breaks; a notice will be placed at the pharmacy counter when this happens. Pharmacy hours are shorter than the clinic's general opening hours. A patient visiting near closing time should check with pharmacy staff that the prescription can be processed before the counter closes. 16.",
+                "distance": 1.03854501247406
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "question": "What should I bring when registering as a new patient?",
+        "expected_chunks": [
+            7
+        ],
+        "answerable": true,
+        "reference_answer": "New patients should bring valid photo identification and provide their full name, date of birth, contact number and current address.",
+        "generated_answer": "When registering as a new patient, you should bring a **valid photo identification document**. In addition, you will need to provide your **full name, date of birth, contact number, and current address** to complete the registration record.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 7,
+                "chunk": "8. NEW PATIENT REGISTRATION\nNew patients should bring a valid photo identification document and provide their full name, date of birth, contact number, and current address. Reception creates a clinic registration record and assigns a fictional patient reference number. Patients should check that their contact details are correct before leaving the desk. If any detail changes later, the patient should ask reception to update the registration record. A patient reference number should be quoted during future administrative enquiries. 9. BLOOD TEST FASTING\nSome blood tests require fasting for a period specified by the ordering clinician or laboratory.",
+                "distance": 0.8311989307403564
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 18,
+                "chunk": "19. INSURANCE AND CLAIM DOCUMENTS\nPatients who intend to submit a claim to an insurer should ask the insurer which documents are required. The clinic can provide an itemised receipt and, where applicable, a copy of the paid invoice. The clinic does not guarantee that an insurer will reimburse a particular service. Patients should confirm coverage, approval requirements, and claim deadlines directly with their insurer before receiving a service. Reception can explain which standard billing documents the clinic is able to issue. 20. FOLLOW-UP APPOINTMENTS\nA clinician may recommend a follow-up appointment and indicate an appropriate review period.",
+                "distance": 1.1238853931427002
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 17,
+                "chunk": "18. BILLING AND PAYMENT\nThe clinic accepts cash, debit cards, and major credit cards at the billing counter. Payment is normally collected after the consultation or service unless reception has explained a different arrangement in advance. Patients should ask for an itemised receipt if they need a breakdown of charges. The fictional clinic does not accept personal cheques. Any question about a charge should be raised with the billing counter before the patient leaves, so staff can review the transaction. 19.",
+                "distance": 1.160430669784546
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "question": "How can I cancel an appointment and how much notice is required?",
+        "expected_chunks": [
+            5
+        ],
+        "answerable": true,
+        "reference_answer": "Patients can cancel by calling reception at 000-555-0142 or visiting the reception desk. They should provide their name and appointment details. At least 4 hours' notice is required. If that is not possible, they should still contact the clinic as soon as possible. Reception provides a cancellation reference.",
+        "generated_answer": "To cancel an appointment, you should:\n\n1. **Contact reception** \u2013 either call the reception line\u202f**000\u2011555\u20110142** or go to the reception desk in person.  \n2. **Provide your details** \u2013 give your name and the specific appointment information (date, time, etc.).  \n3. **Receive a cancellation reference** \u2013 reception will record the cancellation and give you a reference number.\n\n**Notice required:**  \nThe clinic asks that you notify reception **at least\u202f4\u202fhours before the scheduled appointment**. If you cannot give the full 4\u2011hour notice, you should still contact the clinic as soon as possible.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 5,
+                "chunk": "CANCELLING AN APPOINTMENT\nPatients should notify reception at least 4 hours before the scheduled appointment if they need to cancel. Cancellation can be requested by phone at 000-555-0142 or in person at the reception desk. The patient should provide their name and appointment details. Reception will record the cancellation and provide a cancellation reference. If a patient cannot give 4 hours' notice, they should still contact the clinic as soon as possible. The clinic does not charge a cancellation fee in this fictional policy. 7.",
+                "distance": 0.6116068363189697
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 4,
+                "chunk": "5. CHANGING AN APPOINTMENT\nA patient who needs to change an appointment should contact reception by phone or in person. Please provide the existing appointment date, the confirmation reference if available, and the preferred replacement date. Reception will check the schedule and offer available alternatives. A new appointment time is confirmed only after reception issues an updated confirmation reference. Patients should not assume that a requested change has been accepted until they receive confirmation. 6. CANCELLING AN APPOINTMENT\nPatients should notify reception at least 4 hours before the scheduled appointment if they need to cancel.",
+                "distance": 0.9238646030426025
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 2,
+                "chunk": "The final routine consultation slot is scheduled 30 minutes before closing. Opening hours may differ for special events, and any temporary change is displayed at reception and on the clinic notice board. 3. APPOINTMENT BOOKING\nPatients can request an appointment by calling the fictional reception number 000-555-0142 or by visiting the reception desk during opening hours. When booking, provide the patient's name, a contact number, the preferred date, and the preferred consultation type. Reception staff will confirm whether the requested slot is available. An appointment is not confirmed until reception provides a confirmation reference.",
+                "distance": 0.9984896779060364
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "question": "What should I do if I feel unwell before a fasting blood test?",
+        "expected_chunks": [
+            10
+        ],
+        "answerable": true,
+        "reference_answer": "Patients should contact the clinic before travelling for the test. During opening hours, they can call reception and ask for the laboratory team to return their call. Reception will pass on the message but does not provide a clinical assessment. For urgent situations, they should use the appropriate local emergency service.",
+        "generated_answer": "If you begin to feel unwell before a scheduled fasting blood test, the clinic advises the following steps:\n\n1. **Contact the clinic during opening hours** \u2013 Call reception at **000\u2011555\u20110142** and ask that the laboratory team return your call.  \n   *Reception will forward your message to the lab team but will not give a clinical assessment themselves.*\n\n2. **If your condition appears urgent** \u2013 Do **not** wait for a routine callback. Instead, seek immediate help by using the appropriate local emergency service (e.g., calling 911 or your country\u2019s emergency number).\n\nThese actions are the only procedures described in the available clinic documents for feeling unwell before a fasting blood test. No additional guidance on medication or fasting adjustments is provided in this context.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 10,
+                "chunk": "11. IF A PATIENT FEELS UNWELL BEFORE A TEST\nA patient who feels unwell before a scheduled blood test, or who is concerned about fasting, should contact the clinic before travelling for the test. During opening hours, the patient can call reception at 000-555-0142 and ask for the laboratory team to return the call. Reception will pass on the message; it does not provide a clinical assessment. If the situation appears urgent or the patient needs immediate help, they should use the appropriate local emergency service rather than wait for a routine clinic callback. 12.",
+                "distance": 0.6833449602127075
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 8,
+                "chunk": "BLOOD TEST FASTING\nSome blood tests require fasting for a period specified by the ordering clinician or laboratory. When fasting is required, the usual instruction at this fictional clinic is 8 to 12 hours, but the required duration can vary by test. Patients should follow the specific instruction they were given rather than assume that every blood test requires fasting. Water is generally permitted during fasting unless the clinician or laboratory has given different instructions. The clinic does not specify a universal water quantity in this document. 10.",
+                "distance": 0.8061515092849731
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 9,
+                "chunk": "10. MEDICATION AND FASTING QUESTIONS\nPatients who take regular medication and are scheduled for a fasting blood test should ask the ordering clinician for advice before changing, delaying, or skipping a dose. GreenCare Clinic's general preparation information does not determine whether a particular medicine should be taken while fasting. Reception staff cannot provide medication instructions. If a patient is unsure what to do, they should contact the clinician or laboratory before the test and explain which test and medication are involved. 11.",
+                "distance": 0.8929767608642578
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "question": "What documents are needed to collect a laboratory report?",
+        "expected_chunks": [
+            12
+        ],
+        "answerable": true,
+        "reference_answer": "Patients collecting a printed laboratory report should bring their clinic reference number and photo identification. A family member collecting the report on someone else's behalf must first confirm the identity-verification requirements with reception.",
+        "generated_answer": "To pick up a printed laboratory report at the clinic, the patient must bring:\n\n- **Their clinic reference number**  \n- **A photo\u2011identification document**  \n\nIf a family member is collecting the report on the patient\u2019s behalf, they must first check the clinic\u2019s identity\u2011verification requirements with reception.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 12,
+                "chunk": "13. LAB REPORT COLLECTION\nThe expected report collection time is provided by the laboratory when the sample is collected because processing times vary by test. Patients can collect a printed report from the laboratory counter during clinic opening hours. The patient should bring their clinic reference number and photo identification. A family member collecting a report on someone else's behalf must first confirm the clinic's identity-verification requirements with reception. Reports are not handed out solely on the basis of a name given at the counter. 14.",
+                "distance": 0.6662465333938599
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 13,
+                "chunk": "14. REPORT STATUS ENQUIRIES\nFor an enquiry about whether a laboratory report is ready, patients should call 000-555-0142 and ask reception to direct the enquiry to the laboratory team. The caller should provide the clinic reference number and the date the sample was collected. Reception may take a message if laboratory staff are busy. Staff will not disclose report contents over an unverified call. Questions about the meaning of a result should be directed to the ordering clinician. 15.",
+                "distance": 0.928127646446228
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 18,
+                "chunk": "19. INSURANCE AND CLAIM DOCUMENTS\nPatients who intend to submit a claim to an insurer should ask the insurer which documents are required. The clinic can provide an itemised receipt and, where applicable, a copy of the paid invoice. The clinic does not guarantee that an insurer will reimburse a particular service. Patients should confirm coverage, approval requirements, and claim deadlines directly with their insurer before receiving a service. Reception can explain which standard billing documents the clinic is able to issue. 20. FOLLOW-UP APPOINTMENTS\nA clinician may recommend a follow-up appointment and indicate an appropriate review period.",
+                "distance": 1.2307240962982178
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "question": "What are the pharmacy's opening hours on Saturdays?",
+        "expected_chunks": [
+            14
+        ],
+        "answerable": true,
+        "reference_answer": "The pharmacy is open on Saturdays from 9:00 AM to 12:30 PM.",
+        "generated_answer": "The pharmacy is open on Saturdays from **9:00\u202fAM to 12:30\u202fPM**.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 14,
+                "chunk": "15. PHARMACY HOURS\nThe on-site pharmacy is open Monday to Friday, 9:00 AM to 5:30 PM, and Saturday, 9:00 AM to 12:30 PM. It is closed on Sundays and public holidays. The pharmacy may close briefly for stock checks or scheduled breaks; a notice will be placed at the pharmacy counter when this happens. Pharmacy hours are shorter than the clinic's general opening hours. A patient visiting near closing time should check with pharmacy staff that the prescription can be processed before the counter closes. 16.",
+                "distance": 0.44407129287719727
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 1,
+                "chunk": "The reception desk handles registration, appointment enquiries, billing questions, and directions to clinic services. The laboratory and pharmacy operate from separate counters inside the building. Patients should follow the signs at reception when arriving. 2. OPENING HOURS\nThe clinic's general opening hours are Monday to Friday, 8:30 AM to 6:00 PM, and Saturday, 9:00 AM to 1:00 PM. The clinic is closed on Sundays and on its published public holidays. Reception begins processing routine registrations at 8:30 AM on weekdays and 9:00 AM on Saturdays. The final routine consultation slot is scheduled 30 minutes before closing.",
+                "distance": 0.7080297470092773
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 15,
+                "chunk": "16. PRESCRIPTION COLLECTION\nPatients collecting a prescription should present the prescription issued by their clinician and confirm the patient's name at the pharmacy counter. Pharmacy staff check the prescription and advise whether the listed items are available. If an item is unavailable, staff can explain the available next steps and may ask the patient to contact the prescribing clinician. Reception staff do not manage prescription stock and cannot confirm medicine availability. Prescription collection is subject to the pharmacy's opening hours. 17.",
+                "distance": 1.1917750835418701
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Can reception confirm whether a medicine is in stock?",
+        "expected_chunks": [
+            15
+        ],
+        "answerable": true,
+        "reference_answer": "No. Reception staff cannot confirm medicine availability. Pharmacy staff check prescription items and advise whether they are available.",
+        "generated_answer": "No. Reception staff do not manage prescription stock and are unable to confirm whether a medicine is available.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 15,
+                "chunk": "16. PRESCRIPTION COLLECTION\nPatients collecting a prescription should present the prescription issued by their clinician and confirm the patient's name at the pharmacy counter. Pharmacy staff check the prescription and advise whether the listed items are available. If an item is unavailable, staff can explain the available next steps and may ask the patient to contact the prescribing clinician. Reception staff do not manage prescription stock and cannot confirm medicine availability. Prescription collection is subject to the pharmacy's opening hours. 17.",
+                "distance": 0.8255834579467773
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 3,
+                "chunk": "An appointment is not confirmed until reception provides a confirmation reference. Patients should keep that reference and mention it when checking in. 4. WALK-IN VISITS\nWalk-in patients may register at reception without a prior appointment. They are seen according to clinician availability and the clinic's queue order. Patients with appointments are generally prioritised for their reserved slots, but delays can occur if an earlier consultation takes longer than expected. Reception can provide an estimated waiting time when the patient checks in. The estimate is not a guarantee because waiting times depend on the day's patient volume and clinical requirements. 5.",
+                "distance": 0.9618836641311646
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 9,
+                "chunk": "10. MEDICATION AND FASTING QUESTIONS\nPatients who take regular medication and are scheduled for a fasting blood test should ask the ordering clinician for advice before changing, delaying, or skipping a dose. GreenCare Clinic's general preparation information does not determine whether a particular medicine should be taken while fasting. Reception staff cannot provide medication instructions. If a patient is unsure what to do, they should contact the clinician or laboratory before the test and explain which test and medication are involved. 11.",
+                "distance": 1.120255708694458
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Does the clinic automatically book follow-up appointments?",
+        "expected_chunks": [
+            19
+        ],
+        "answerable": true,
+        "reference_answer": "No. Patients should contact reception to book a recommended follow-up appointment. The clinic does not automatically create a follow-up booking unless reception confirms it.",
+        "generated_answer": "No.\u202fAccording to the clinic\u2019s policy, follow\u2011up appointments are **not** created automatically; they must be booked by the patient through reception, and the appointment is only confirmed once reception provides a confirmation reference.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 19,
+                "chunk": "FOLLOW-UP APPOINTMENTS\nA clinician may recommend a follow-up appointment and indicate an appropriate review period. Patients should contact reception to book the recommended follow-up slot. When booking, mention that the appointment is a follow-up and provide the date of the previous consultation if known. The clinic does not automatically create a follow-up booking unless reception confirms it. If symptoms change or a concern becomes urgent before the planned follow-up, patients should seek appropriate clinical advice rather than wait for the scheduled review. 21.",
+                "distance": 0.44217294454574585
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 3,
+                "chunk": "An appointment is not confirmed until reception provides a confirmation reference. Patients should keep that reference and mention it when checking in. 4. WALK-IN VISITS\nWalk-in patients may register at reception without a prior appointment. They are seen according to clinician availability and the clinic's queue order. Patients with appointments are generally prioritised for their reserved slots, but delays can occur if an earlier consultation takes longer than expected. Reception can provide an estimated waiting time when the patient checks in. The estimate is not a guarantee because waiting times depend on the day's patient volume and clinical requirements. 5.",
+                "distance": 0.7109351754188538
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 2,
+                "chunk": "The final routine consultation slot is scheduled 30 minutes before closing. Opening hours may differ for special events, and any temporary change is displayed at reception and on the clinic notice board. 3. APPOINTMENT BOOKING\nPatients can request an appointment by calling the fictional reception number 000-555-0142 or by visiting the reception desk during opening hours. When booking, provide the patient's name, a contact number, the preferred date, and the preferred consultation type. Reception staff will confirm whether the requested slot is available. An appointment is not confirmed until reception provides a confirmation reference.",
+                "distance": 0.7913875579833984
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Can I collect a report using only my name?",
+        "expected_chunks": [
+            12
+        ],
+        "answerable": true,
+        "reference_answer": "No. Reports are not handed out solely on the basis of a name. Patients must bring their clinic reference number and photo identification.",
+        "generated_answer": "No. According to the clinic\u2019s lab report collection policy, a report is **not** handed out solely on the basis of a name. To collect a report you must bring:\n\n- Your clinic reference number, and  \n- Photo identification.  \n\nIf someone else is collecting the report on your behalf, they must first verify the clinic\u2019s identity\u2011verification requirements with reception.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 12,
+                "chunk": "13. LAB REPORT COLLECTION\nThe expected report collection time is provided by the laboratory when the sample is collected because processing times vary by test. Patients can collect a printed report from the laboratory counter during clinic opening hours. The patient should bring their clinic reference number and photo identification. A family member collecting a report on someone else's behalf must first confirm the clinic's identity-verification requirements with reception. Reports are not handed out solely on the basis of a name given at the counter. 14.",
+                "distance": 1.219257116317749
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "question": "Can I submit a complaint by telephone?",
+        "expected_chunks": [
+            22
+        ],
+        "answerable": true,
+        "reference_answer": "Yes. Patients can call 000-555-0142 and ask for the clinic manager. They should describe the issue, the date it occurred and the service area involved.",
+        "generated_answer": "Yes. You can submit a complaint by telephone by calling the clinic\u2019s reception number\u202f000\u2011555\u20110142 and asking for the clinic manager.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 22,
+                "chunk": "23. FEEDBACK AND COMPLAINTS\nPatients can provide feedback or make a complaint in person at reception or by calling 000-555-0142 and asking for the clinic manager. The patient should describe the issue, the date it occurred, and the service area involved. Reception can record the concern and forward it to the manager. The clinic aims to acknowledge a complaint within 2 working days. A response requiring investigation may take longer, and the manager will explain the next steps. 24. CONTACT DETAILS\nThe fictional GreenCare Clinic reception number is 000-555-0142. The clinic's fictional email address is hello@greencare.example.",
+                "distance": 1.09540593624115
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "question": "Is the clinic open on Sundays?",
+        "expected_chunks": [
+            1
+        ],
+        "answerable": true,
+        "reference_answer": "No. The clinic is closed on Sundays and on its published public holidays.",
+        "generated_answer": "No. According to the clinic\u2019s opening\u2011hours information, the clinic is closed on Sundays.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 1,
+                "chunk": "The reception desk handles registration, appointment enquiries, billing questions, and directions to clinic services. The laboratory and pharmacy operate from separate counters inside the building. Patients should follow the signs at reception when arriving. 2. OPENING HOURS\nThe clinic's general opening hours are Monday to Friday, 8:30 AM to 6:00 PM, and Saturday, 9:00 AM to 1:00 PM. The clinic is closed on Sundays and on its published public holidays. Reception begins processing routine registrations at 8:30 AM on weekdays and 9:00 AM on Saturdays. The final routine consultation slot is scheduled 30 minutes before closing.",
+                "distance": 0.7378270030021667
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 14,
+                "chunk": "15. PHARMACY HOURS\nThe on-site pharmacy is open Monday to Friday, 9:00 AM to 5:30 PM, and Saturday, 9:00 AM to 12:30 PM. It is closed on Sundays and public holidays. The pharmacy may close briefly for stock checks or scheduled breaks; a notice will be placed at the pharmacy counter when this happens. Pharmacy hours are shorter than the clinic's general opening hours. A patient visiting near closing time should check with pharmacy staff that the prescription can be processed before the counter closes. 16.",
+                "distance": 0.910293459892273
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 2,
+                "chunk": "The final routine consultation slot is scheduled 30 minutes before closing. Opening hours may differ for special events, and any temporary change is displayed at reception and on the clinic notice board. 3. APPOINTMENT BOOKING\nPatients can request an appointment by calling the fictional reception number 000-555-0142 or by visiting the reception desk during opening hours. When booking, provide the patient's name, a contact number, the preferred date, and the preferred consultation type. Reception staff will confirm whether the requested slot is available. An appointment is not confirmed until reception provides a confirmation reference.",
+                "distance": 0.9820407629013062
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "question": "What is the consultation fee?",
+        "expected_chunks": [],
+        "answerable": false,
+        "reference_answer": "The available clinic documents do not provide enough information to answer this question.",
+        "generated_answer": "The available clinic documents do not provide enough information to answer this question.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 17,
+                "chunk": "18. BILLING AND PAYMENT\nThe clinic accepts cash, debit cards, and major credit cards at the billing counter. Payment is normally collected after the consultation or service unless reception has explained a different arrangement in advance. Patients should ask for an itemised receipt if they need a breakdown of charges. The fictional clinic does not accept personal cheques. Any question about a charge should be raised with the billing counter before the patient leaves, so staff can review the transaction. 19.",
+                "distance": 1.0999382734298706
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 2,
+                "chunk": "The final routine consultation slot is scheduled 30 minutes before closing. Opening hours may differ for special events, and any temporary change is displayed at reception and on the clinic notice board. 3. APPOINTMENT BOOKING\nPatients can request an appointment by calling the fictional reception number 000-555-0142 or by visiting the reception desk during opening hours. When booking, provide the patient's name, a contact number, the preferred date, and the preferred consultation type. Reception staff will confirm whether the requested slot is available. An appointment is not confirmed until reception provides a confirmation reference.",
+                "distance": 1.206231951713562
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "question": "Does the clinic provide home blood collection?",
+        "expected_chunks": [],
+        "answerable": false,
+        "reference_answer": "The available clinic documents do not provide enough information to answer this question.",
+        "generated_answer": "The available clinic documents do not provide enough information to answer this question.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 17,
+                "chunk": "18. BILLING AND PAYMENT\nThe clinic accepts cash, debit cards, and major credit cards at the billing counter. Payment is normally collected after the consultation or service unless reception has explained a different arrangement in advance. Patients should ask for an itemised receipt if they need a breakdown of charges. The fictional clinic does not accept personal cheques. Any question about a charge should be raised with the billing counter before the patient leaves, so staff can review the transaction. 19.",
+                "distance": 0.8983222246170044
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 7,
+                "chunk": "8. NEW PATIENT REGISTRATION\nNew patients should bring a valid photo identification document and provide their full name, date of birth, contact number, and current address. Reception creates a clinic registration record and assigns a fictional patient reference number. Patients should check that their contact details are correct before leaving the desk. If any detail changes later, the patient should ask reception to update the registration record. A patient reference number should be quoted during future administrative enquiries. 9. BLOOD TEST FASTING\nSome blood tests require fasting for a period specified by the ordering clinician or laboratory.",
+                "distance": 1.0304845571517944
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 18,
+                "chunk": "19. INSURANCE AND CLAIM DOCUMENTS\nPatients who intend to submit a claim to an insurer should ask the insurer which documents are required. The clinic can provide an itemised receipt and, where applicable, a copy of the paid invoice. The clinic does not guarantee that an insurer will reimburse a particular service. Patients should confirm coverage, approval requirements, and claim deadlines directly with their insurer before receiving a service. Reception can explain which standard billing documents the clinic is able to issue. 20. FOLLOW-UP APPOINTMENTS\nA clinician may recommend a follow-up appointment and indicate an appropriate review period.",
+                "distance": 1.0313441753387451
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "question": "What is the exact waiting time for a walk-in patient?",
+        "expected_chunks": [],
+        "answerable": false,
+        "reference_answer": "The exact waiting time is not specified. Reception can provide an estimate when the patient checks in, but it is not guaranteed.",
+        "generated_answer": "The clinic\u2019s documents state that walk\u2011in patients can be given **an estimated waiting time** when they check in at reception. However, the estimate is not a guarantee and varies with the day\u2019s patient volume and clinical requirements.  \n\n**The documents do not provide a specific or exact waiting time for walk\u2011in patients.**",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 3,
+                "chunk": "An appointment is not confirmed until reception provides a confirmation reference. Patients should keep that reference and mention it when checking in. 4. WALK-IN VISITS\nWalk-in patients may register at reception without a prior appointment. They are seen according to clinician availability and the clinic's queue order. Patients with appointments are generally prioritised for their reserved slots, but delays can occur if an earlier consultation takes longer than expected. Reception can provide an estimated waiting time when the patient checks in. The estimate is not a guarantee because waiting times depend on the day's patient volume and clinical requirements. 5.",
+                "distance": 0.7831662893295288
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 6,
+                "chunk": "7. CHECK-IN AND ARRIVAL\nPatients with appointments should arrive 15 minutes before their scheduled time to complete check-in. New patients may need additional time to provide registration details. At reception, provide the appointment confirmation reference, if one was issued, and confirm the patient's name and contact number. Patients attending for a laboratory test should follow any test-specific preparation instructions provided by the clinician or laboratory. Arriving early does not guarantee that the consultation will begin immediately. 8.",
+                "distance": 0.9231288433074951
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 11,
+                "chunk": "12. LABORATORY ARRIVAL\nPatients attending for a blood test should check in at reception 15 minutes before the scheduled collection time. After check-in, reception directs the patient to the laboratory waiting area. Patients should bring any laboratory request form they were given and should tell the laboratory staff if they were instructed to fast. If a patient arrives late, the laboratory team will decide whether the collection can still be completed or whether a new slot is required. Reception can help arrange another appointment if necessary. 13.",
+                "distance": 1.0340354442596436
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "question": "Which doctor is available tomorrow?",
+        "expected_chunks": [],
+        "answerable": false,
+        "reference_answer": "The available clinic documents do not provide enough information to answer this question.",
+        "generated_answer": "The available clinic documents do not provide enough information to answer this question.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 19,
+                "chunk": "FOLLOW-UP APPOINTMENTS\nA clinician may recommend a follow-up appointment and indicate an appropriate review period. Patients should contact reception to book the recommended follow-up slot. When booking, mention that the appointment is a follow-up and provide the date of the previous consultation if known. The clinic does not automatically create a follow-up booking unless reception confirms it. If symptoms change or a concern becomes urgent before the planned follow-up, patients should seek appropriate clinical advice rather than wait for the scheduled review. 21.",
+                "distance": 1.2287451028823853
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "question": "Does the pharmacy deliver medicines to patients' homes?",
+        "expected_chunks": [],
+        "answerable": false,
+        "reference_answer": "The available clinic documents do not provide enough information to answer this question.",
+        "generated_answer": "The available clinic documents do not provide enough information to answer this question.",
+        "sources": [
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 15,
+                "chunk": "16. PRESCRIPTION COLLECTION\nPatients collecting a prescription should present the prescription issued by their clinician and confirm the patient's name at the pharmacy counter. Pharmacy staff check the prescription and advise whether the listed items are available. If an item is unavailable, staff can explain the available next steps and may ask the patient to contact the prescribing clinician. Reception staff do not manage prescription stock and cannot confirm medicine availability. Prescription collection is subject to the pharmacy's opening hours. 17.",
+                "distance": 0.8904584646224976
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 14,
+                "chunk": "15. PHARMACY HOURS\nThe on-site pharmacy is open Monday to Friday, 9:00 AM to 5:30 PM, and Saturday, 9:00 AM to 12:30 PM. It is closed on Sundays and public holidays. The pharmacy may close briefly for stock checks or scheduled breaks; a notice will be placed at the pharmacy counter when this happens. Pharmacy hours are shorter than the clinic's general opening hours. A patient visiting near closing time should check with pharmacy staff that the prescription can be processed before the counter closes. 16.",
+                "distance": 0.9944084286689758
+            },
+            {
+                "document_id": "doc001",
+                "source": "documents/greencare_clinic_knowledge_base.txt",
+                "chunk_index": 23,
+                "chunk": "The clinic's fictional email address is hello@greencare.example. Patients can use these details for appointment changes, opening-hour enquiries, report-status enquiries, and general administrative questions. For a laboratory question, ask reception to direct the message to the laboratory team. For a pharmacy stock or refill question, contact the pharmacy counter during pharmacy hours. The email address is for routine enquiries and is not monitored as an emergency service. 25. EMERGENCY AND URGENT SITUATIONS\nThe clinic is not an emergency department and does not provide a 24-hour emergency service.",
+                "distance": 1.048378348350525
+            }
+        ]
+    }
+]

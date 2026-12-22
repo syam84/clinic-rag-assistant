@@ -11,7 +11,7 @@ def answer_question(collection_name:str,question:str,clinic_id:int):
 
     filtered_chunks = filter_relevant_chunks(
         retrieved_chunks,
-        distance_threshold=1.0
+        distance_threshold=1.25
     )
     if not filtered_chunks:
         return {
