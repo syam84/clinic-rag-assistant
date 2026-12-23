@@ -36,11 +36,11 @@ def calculate_reciprocal_rank(expected_chunks: list[int],retrieved_chunks: list[
         if chunk in expected_set:
             return 1/rank
     
-    return 0
+    return 0.0
 
 def calculate_mrr(reciprocal_ranks: list[float]) -> float:
-    if len(reciprocal_ranks)<1:
-        return 0
+    if not reciprocal_ranks:
+        return 0.0
 
     return sum(reciprocal_ranks) / len(reciprocal_ranks)
 
