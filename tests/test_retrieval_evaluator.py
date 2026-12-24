@@ -1,8 +1,10 @@
 import pytest
+from pathlib import Path
 from rag.retrieval_evaluator import calculate_precision_at_k,calculate_recall_at_k,calculate_reciprocal_rank,calculate_mrr
+from rag.retrieval_evaluation_runner import evaluate_retrieval_question,aggregate_retrieval_metrics,run_retrieval_evaluation
 
 #Tests All Possible Precision Outcomes
-def test_precision_at_k_returns_one_when_all_chunks_are_relevent():
+def test_precision_at_k_returns_one_when_all_chunks_are_relevant():
     expected_chunks = [2, 4]
     retrieved_chunks = [2, 4]
     precision = calculate_precision_at_k(expected_chunks,retrieved_chunks,2)
@@ -24,7 +26,7 @@ def test_precision_when_no_chunks_retrieved():
 
     assert precision == 0.0
 
-def test_precision_when_no_relevent_chunnks_retrieved():
+def test_precision_when_no_relevant_chunks_retrieved():
     expected_chunks = [2,4]
     retrieved_chunks = [7,8,9]
 
@@ -142,7 +144,7 @@ def test_mrr_all_question_rank_first():
 
     assert mrr_score == 1
 
-def test_mrr_different_ranking_postions():
+def test_mrr_different_ranking_positions():
     score_list = [1.0,0.5,0.75,0.25]
     mrr_score = calculate_mrr(score_list)
 
@@ -159,3 +161,70 @@ def test_mrr_with_missing_ranks():
     mrr_score = calculate_mrr(score_list)
 
     assert mrr_score == 0.0
+
+def test_evaluate_retrieval_question_returns_expected_metrics():
+    record = {
+        "expected_chunks": [2, 5],
+        "sources": [
+            {"chunk_index": 7},
+            {"chunk_index": 2},
+            {"chunk_index": 5}
+        ],
+        "answerable": True
+    }
+    result = evaluate_retrieval_question(record,3)
+
+    assert result["precision_at_3"] == pytest.approx(2/3)
+    assert result["recall_at_3"] == 1
+    assert result["reciprocal_rank"] == 0.5
+
+def test_evaluate_retrieval_question_rejects_unanswerable_question():
+    record = {
+        "expected_chunks": [],
+        "sources": [],
+        "answerable": False
+    }
+
+    with pytest.raises(ValueError, match="The question is not answerable !!!"):
+        evaluate_retrieval_question(record, 3)
+
+def test_aggregation_calculation_function_valid_response():
+    question_results = [
+        {
+            "precision_at_3": 0.33,
+            "recall_at_3": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "precision_at_3": 0.67,
+            "recall_at_3": 1.0,
+            "reciprocal_rank": 0.5
+        },
+        {
+            "precision_at_3": 0.33,
+            "recall_at_3": 0.5,
+            "reciprocal_rank": 0.3333
+        }
+    ]
+
+    result = aggregate_retrieval_metrics(question_results)
+
+    assert result['mean_precision_at_3'] == pytest.approx(0.4433333333333333)
+    assert result["mean_recall_at_3"] == pytest.approx(0.8333333333333333)
+    assert result["mrr"] == pytest.approx(0.6111)
+    assert result["total_questions"] == 3
+
+def test_aggregation_calculation_function_with_empty_result():
+    question_results = []
+
+    result = aggregate_retrieval_metrics(question_results)
+
+    assert result['mean_precision_at_3'] == 0
+    assert result["mean_recall_at_3"] == 0
+    assert result["mrr"] == 0
+    assert result["total_questions"] == 0
+
+def test_retrieval_evaluation():
+    evaluation_result = run_retrieval_evaluation(Path("rag_evaluation_results.json"),3)
+
+    assert evaluation_result["total_questions"] == 20
