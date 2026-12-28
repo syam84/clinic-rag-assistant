@@ -44,22 +44,25 @@ def evaluate_retrieval_question(record: dict, k: int = 3) -> dict:
         "reciprocal_rank": reciprocal_ranks
     }
 
-def aggregate_retrieval_metrics(question_results: list[dict]) -> dict:
+def aggregate_retrieval_metrics(question_results: list[dict], k: int) -> dict:
+    if k < 1:
+        raise ValueError("k must be greater than 0")
+
     if not question_results:
         return {
-            "mean_precision_at_3": 0.0,
-            "mean_recall_at_3": 0.0,
+            f"mean_precision_at_{k}": 0.0,
+            f"mean_recall_at_{k}": 0.0,
             "mrr": 0.0,
             "total_questions": 0
         }
 
-    precision = [r["precision_at_3"] for r in question_results]
-    recall = [r["recall_at_3"] for r in question_results]
+    precision = [r[f"precision_at_{k}"] for r in question_results]
+    recall = [r[f"recall_at_{k}"] for r in question_results]
     reciprocal_ranks = [r["reciprocal_rank"] for r in question_results]
 
     return {
-        "mean_precision_at_3": calculate_mrr(precision),
-        "mean_recall_at_3": calculate_mrr(recall),
+        f"mean_precision_at_{k}": calculate_mrr(precision),
+        f"mean_recall_at_{k}": calculate_mrr(recall),
         "mrr": calculate_mrr(reciprocal_ranks),
         "total_questions": len(question_results)
     }
@@ -76,6 +79,6 @@ def run_retrieval_evaluation(file_path: Path, k: int = 3) -> dict:
         question_results.append(evaluation_result)
 
 
-    aggregate_results = aggregate_retrieval_metrics(question_results)
+    aggregate_results = aggregate_retrieval_metrics(question_results,k)
 
     return aggregate_results

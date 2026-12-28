@@ -1,7 +1,10 @@
 import pytest
+import json
 from pathlib import Path
 from rag.retrieval_evaluator import calculate_precision_at_k,calculate_recall_at_k,calculate_reciprocal_rank,calculate_mrr
 from rag.retrieval_evaluation_runner import evaluate_retrieval_question,aggregate_retrieval_metrics,run_retrieval_evaluation
+from rag.generate_retrieval_results import generate_retrieval_results
+from rag.bm25_retriever import search_bm25
 
 #Tests All Possible Precision Outcomes
 def test_precision_at_k_returns_one_when_all_chunks_are_relevant():
@@ -207,7 +210,7 @@ def test_aggregation_calculation_function_valid_response():
         }
     ]
 
-    result = aggregate_retrieval_metrics(question_results)
+    result = aggregate_retrieval_metrics(question_results,3)
 
     assert result['mean_precision_at_3'] == pytest.approx(0.4433333333333333)
     assert result["mean_recall_at_3"] == pytest.approx(0.8333333333333333)
@@ -217,7 +220,7 @@ def test_aggregation_calculation_function_valid_response():
 def test_aggregation_calculation_function_with_empty_result():
     question_results = []
 
-    result = aggregate_retrieval_metrics(question_results)
+    result = aggregate_retrieval_metrics(question_results,3)
 
     assert result['mean_precision_at_3'] == 0
     assert result["mean_recall_at_3"] == 0
@@ -228,3 +231,62 @@ def test_retrieval_evaluation():
     evaluation_result = run_retrieval_evaluation(Path("rag_evaluation_results.json"),3)
 
     assert evaluation_result["total_questions"] == 20
+
+def test_retrieval_evaluation_passes_custom_k(monkeypatch):
+    received_k_values = []
+
+    def fake_evaluate_retrieval_question(record, k):
+        received_k_values.append(k)
+
+        return {
+            "precision_at_5": 0.8,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0
+        }
+
+    monkeypatch.setattr(
+        "rag.retrieval_evaluation_runner.evaluate_retrieval_question",
+        fake_evaluate_retrieval_question
+    )
+
+    result = run_retrieval_evaluation(
+        Path("rag_evaluation_results.json"),
+        k=5
+    )
+
+    assert len(received_k_values) == 20
+    assert all(k == 5 for k in received_k_values)
+    assert result["total_questions"] == 20
+
+def test_bm25_chunk_retriever(tmp_path):
+    def fake_retriever(collection_name, question, clinic_id, top_k):
+        return [
+            {
+                "document_id": "doc1",
+                "source": "clinic.txt",
+                "chunk_index": 2,
+                "chunk": "Clinic opening hours are 9 AM to 5 PM."
+            },
+            {
+                "document_id": "doc1",
+                "source": "clinic.txt",
+                "chunk_index": 5,
+                "chunk": "Appointments can be booked by telephone."
+            }
+        ]
+    output_file = tmp_path / "rag_bm25_evaluation_results_test.json"
+    generate_retrieval_results(
+            Path("rag_evaluation_results.json"),
+            output_file,
+            fake_retriever
+        )
+    assert output_file.exists()
+    with open(output_file, "r", encoding="utf-8") as file:
+        result = json.load(file)
+
+    assert len(result) == 25
+    assert all(len(record["sources"]) == 2 for record in result)
+    assert "expected_chunks" in result[0]
+    assert "answerable" in result[0]
+    assert result[0]["sources"][0]["chunk_index"] == 2
+    assert result[0]["sources"][1]["chunk_index"] == 5
