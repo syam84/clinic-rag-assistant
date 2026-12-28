@@ -1,5 +1,6 @@
 from rag.retriever import retrieve_relevant_chunks
 from rag.generator import generate_response
+from rag.retrieval_filters import filter_relevant_chunks
 
 def answer_question(collection_name:str,question:str,clinic_id:int):
     retrieved_chunks = retrieve_relevant_chunks(collection_name,question,clinic_id,3)
@@ -39,12 +40,4 @@ def answer_question(collection_name:str,question:str,clinic_id:int):
     }
     return response
 
-def filter_relevant_chunks(results, distance_threshold):
-    filtered_chunks = []
-    for chunk in results:
-        if chunk.get("distance")>distance_threshold:
-            continue
 
-        filtered_chunks.append(chunk)
-
-    return filtered_chunks

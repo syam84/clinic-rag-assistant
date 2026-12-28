@@ -2,6 +2,7 @@ from rag.document_loader import load_document
 from rag.chunker import chunk_text
 from rag.embedding import generate_embeddings
 from rag.vector_store import add_documents
+from rag.categories import normalize_category
 
 def prepare_metadata(clinic_id,document_id,category,source,number_of_chunks) -> list[dict]:
     if number_of_chunks < 0:
@@ -25,6 +26,7 @@ def ingest_document(
     chunk_size: int = 150,
     overlap_sentences: int = 1,
 ):
+    category = normalize_category(category)
     contents = load_document(file_path)
     chunked_content = chunk_text(contents,chunk_size,overlap_sentences)
     if not chunked_content:
