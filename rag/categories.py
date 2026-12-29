@@ -16,7 +16,8 @@ def is_valid_category(category: str) -> bool:
 def normalize_category(category: str) -> str:
     category = category.strip().lower()
 
-    if not any(cat.lower() == category for cat in DOCUMENT_CATEGORIES):
-        raise ValueError("Mentioned Category is not Supported!!!")
+    for cat in DOCUMENT_CATEGORIES:
+        if cat.lower() == category:
+            return cat
 
-    return category.title()
+    raise ValueError("Mentioned Category is not Supported!!!")

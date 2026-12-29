@@ -1,19 +1,10 @@
-from rag.retriever import retrieve_relevant_chunks
 from rag.generator import generate_response
-from rag.retrieval_filters import filter_relevant_chunks
+from rag.retrieval_service import retrieve_with_fallback
+from rag.question_classifier import classify_question
 
 def answer_question(collection_name:str,question:str,clinic_id:int):
-    retrieved_chunks = retrieve_relevant_chunks(collection_name,question,clinic_id,3)
-    if not retrieved_chunks:
-        return {
-            "answer": "Clinic knowledge base doesn't contain enough information regarding your question. Please contact our support",
-            "sources": [],
-        }
-
-    filtered_chunks = filter_relevant_chunks(
-        retrieved_chunks,
-        distance_threshold=1.25
-    )
+    category = classify_question(question)
+    filtered_chunks = retrieve_with_fallback(collection_name,question,clinic_id,category,3,1.35)
     if not filtered_chunks:
         return {
             "answer": "Clinic knowledge base doesn't contain enough information regarding your question. Please contact our support",

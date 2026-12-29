@@ -1,0 +1,2 @@
+8. NEW PATIENT REGISTRATION
+New patients should bring a valid photo identification document and provide their full name, date of birth, contact number, and current address. Reception creates a clinic registration record and assigns a fictional patient reference number. Patients should check that their contact details are correct before leaving the desk. If any detail changes later, the patient should ask reception to update the registration record. A patient reference number should be quoted during future administrative enquiries.

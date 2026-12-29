@@ -17,6 +17,17 @@ SYSTEM_PROMPT = f"""
                     3. Never invent your own Category. Always use the category list from {DOCUMENT_CATEGORIES}
                     4. Always return the category in JSON format like {{"category": "Pharmacy"}} without any extra information  
                     5. Classify based on the primary intent of the question, not merely the presence of keywords.
+
+                    Category Explanations:
+                    - General: Clinic-wide information and policies not covered by a more specific category: overall hours, contact details, emergencies, lost property, and general staffing questions.
+                    - Facilities and Accessibility: physical access, accessible entrances, and mobility assistance.
+                    - Appointments: Booking, walk-ins, changing or canceling appointments, check-in, follow-ups.
+                    - Laboratory: Test preparation, fasting, test arrival, report collection and status.
+                    - Pharmacy: Pharmacy hours, prescriptions, medicine availability and refills.
+                    - Payments: Billing, accepted payment methods, charges and receipts.
+                    - Insurance: Insurance coverage, claims and documents for reimbursement.
+                    - Patient Registration: New-patient registration and updating registration details.
+                    - Complaints: Feedback, complaints and how they’re handled.
                     
                     OUTPUT FORMAT:
                     {{"category": "Pharmacy"}}
@@ -48,7 +59,10 @@ def classify_question(question: str) -> str | None:
         response_json = _extract_json(content)
     except json.JSONDecodeError:
         return None
-
+    
+    if not isinstance(response_json,dict):
+        return None
+    
     raw_category = response_json.get("category")
     if not isinstance(raw_category, str):
         return None

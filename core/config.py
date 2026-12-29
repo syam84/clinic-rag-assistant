@@ -10,5 +10,6 @@ class Settings(BaseSettings):
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 30
     GROQ_API_KEY: str
     RAG_CLINIC_ID: int = 101
+    RAG_COLLECTION_NAME:str
 
 settings = Settings()

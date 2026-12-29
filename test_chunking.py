@@ -22,5 +22,5 @@ for index, chunk in enumerate(chunks):
     print(f"\nChunk {index}")
     print(chunk)"""
 
-chunked_details = ingest_document("greencare_overlap","documents/greencare_clinic_knowledge_base.txt",101,"doc001","knowledge base",100,1)
+chunked_details = ingest_document("greencare_categorized_v2","documents/facilities_and_accessibility.txt",101,"doc001","Facilities and Accessibility",100,1)
 print(len(chunked_details))

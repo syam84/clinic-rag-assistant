@@ -5,7 +5,7 @@ def retrieve_with_fallback(
     collection_name: str,
     question: str,
     clinic_id: int,
-    category: str,
+    category: str | None,
     top_k: int = 3,
     distance_threshold: float = 1.25
 ):

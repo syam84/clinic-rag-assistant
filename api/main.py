@@ -427,6 +427,7 @@ def ask_clinic_knowledge(
     current_user: DBUser = Depends(get_current_user_from_jwt)
 ):
     return answer_question(
+        settings.RAG_COLLECTION_NAME,
         question=request_data.question,
         clinic_id=settings.RAG_CLINIC_ID
     )
