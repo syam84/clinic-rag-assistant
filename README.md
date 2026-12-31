@@ -36,6 +36,7 @@ models/       Domain models and SQLAlchemy table models
 schemas/      Pydantic request and response schemas
 services/     Business logic for patients, appointments, users, tokens
 rag/          Document loading, chunking, embeddings, retrieval, generation
+scripts/      Repeatable ingestion and maintenance commands
 migrations/   Alembic migrations
 templates/    Jinja2 pages
 static/       CSS
@@ -66,6 +67,7 @@ tests/        pytest suite, including tests/rag for retrieval evaluation
    | `ACCESS_TOKEN_EXPIRE_MINUTES` | Defaults to `30` |
    | `GROQ_API_KEY` | API key for the Groq LLM |
    | `RAG_CLINIC_ID` | Clinic whose documents the assistant searches. Defaults to `101` |
+   | `RAG_COLLECTION_NAME` | Chroma collection used by the RAG API. The example value is `greencare_categorized_v2` |
 
 3. Create the database:
 
@@ -74,18 +76,18 @@ tests/        pytest suite, including tests/rag for retrieval evaluation
    alembic upgrade head
    ```
 
-4. Ingest the sample documents into ChromaDB (stored in `./chroma_db`):
+4. Build the categorized knowledge collection in ChromaDB (stored in `./chroma_db`):
 
-   ```python
-   from rag.ingestion import ingest_document
+   ```bash
+   python scripts/ingest_categorized_documents.py --reset
+   ```
 
-   ingest_document(
-       collection_name="greencare_overlap",
-       file_path="documents/greencare_clinic_knowledge_base.txt",
-       clinic_id=101,
-       document_id="doc001",
-       category="knowledge base",
-   )
+   The script reads the nine category-specific text files in `documents/`, assigns each its canonical category and a unique document ID, then checks the stored categories. `--reset` deletes and rebuilds only the collection named by `--collection` (default: `greencare_categorized_v2`). Omit `--reset` for a first build; the script stops if that collection already exists, preventing accidental duplicates.
+
+   To use another clinic ID or collection name:
+
+   ```bash
+   python scripts/ingest_categorized_documents.py --reset --clinic-id 101 --collection greencare_categorized_v2
    ```
 
 5. Run the app:
