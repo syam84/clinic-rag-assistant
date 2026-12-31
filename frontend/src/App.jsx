@@ -5,7 +5,7 @@ function ClinicHeader({clinicName}){
   return(
     <>
       <header>
-          <h1>{clinicName}</h1>
+          <h1 id="main-header">{clinicName}</h1>
       </header>
     </>
   )
@@ -32,6 +32,21 @@ function CardSection() {
   );
 }
 
+function VisitInformation(){
+    return(
+      <section id="visitor-information" className="center-section">
+        <h2>Information for Visitors</h2>
+        <div className="list_grid">
+            <ul>
+              <li>Clinic hours: weekdays 8:30 AM–6:00 PM; Saturday 9:00 AM–1:00 PM</li>
+              <li>Reception: 000-555-0142</li>
+              <li>Pharmacy hours: weekdays 9:00 AM–5:30 PM; Saturday 9:00 AM–12:30 PM</li>
+            </ul>
+        </div>
+      </section>
+    )
+}
+
 function App() {
   return (
     <>
@@ -46,7 +61,8 @@ function App() {
             <a href="#" className="hero-secondary">Ask the clinic assistant</a>
         </div>
       </section>    
-      <CardSection />  
+      <CardSection /> 
+      <VisitInformation /> 
     </>
   )
 }

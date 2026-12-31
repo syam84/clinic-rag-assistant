@@ -1,3 +1,7 @@
+#center > header > h1#main-header{
+  color: rgb(35, 119, 91);
+  font-size: 30px;
+}
 #center {
   padding: 0 24px;
 }
@@ -151,7 +155,17 @@
   color: var(--text);
   line-height: 1.65;
 }
-
+.center-section{
+  width: min(calc(100% - 48px), 1160px);
+  margin: 0 auto;
+  padding: 10px 0 88px;
+}
+.center-section > h2 {
+  margin: 0 0 24px;
+  color: var(--heading);
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  letter-spacing: -0.035em;
+}
 @media (max-width: 760px) {
   .hero {
     margin-top: 24px;
@@ -192,7 +206,7 @@
     width: 100%;
   }
 
-  .cards-section {
+  .cards-section,.center-section {
     width: calc(100% - 32px);
   }
 }
